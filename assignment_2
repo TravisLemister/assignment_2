@@ -1,0 +1,87 @@
+//Travis Lemister, Cybersecurity Major, Computer Science minor
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        int count = 0;
+        Scanner sc = new Scanner(System.in);
+        String question1 = ("How many States are in the US?(Integer)");
+        System.out.println(question1);
+        int input1 = sc.nextInt();
+        if (input1 == 50){
+            System.out.println("Correct");
+            count = (count + 1);
+        }else { 
+            System.out.println("Incorrect");
+        }
+        
+        String question2= ("What year did Marist become a university?");
+        System.out.println(question2);
+        int input2 = sc.nextInt();
+        if (input2 == 2025){
+            System.out.println("Correct");
+            count = count + 1;
+        }else{
+            System.out.println("Incorrect");
+        }
+        
+        String question3=("How old am I?");
+        System.out.println(question3);
+        int input3 = sc.nextInt();
+        if (input3 == 19){
+            System.out.println("Correct");
+            count = count + 1;
+        }else{
+            System.out.println("Incorrect");
+        }
+        
+        System.out.println("Your score is " + count);   
+
+// I learned the count from my Dad and I also learned that I forgot some things in the syntax area which is why I only did answers with integers. 
+//I also know I will be attending lab this week for help and not waiting until the last minute like usual. 
+
+
+//Debug File
+
+        int var1 = 4;
+        if (var1 > 4){
+            System.out.println("Var1 is greater than 4");
+        } else if (var1 == 4){
+            System.out.println("Var1 is equal to 4");
+        }else{
+            System.out.println("Var1 is less than 4");
+        }
+
+        int var2 = 6;
+        if (var2 == 5){
+            System.out.println("Var2 is 5");
+        } else if (var2 >= 7){
+            System.out.println("Var2 is greater than or equal to 7");
+        } else if (var2 < 5){
+            System.out.println("Var2 is less than 5");
+        } else{
+            System.out.println("Var2 is 6");
+        }
+
+        int var3 = 5;
+        if (var3 >= 6){
+            System.out.println("Var3 is greater than or equal to 6");
+        } else if (var3 < 5) {
+            System.out.println("Var3 is less than 5");
+        } else {
+            System.out.println("Var3 is less than 10");
+        }
+
+
+
+
+        //for this section: why are we not entering the if statement?
+        if ("Marist" == "marist"){
+            System.out.println("Marist college!");
+        } else{
+            System.out.println("Not marist college :(!");
+        }
+// We are not entering the if statement because Java is case sensitive. Marist is not equal to marist. 
+    }
+}
+
+
